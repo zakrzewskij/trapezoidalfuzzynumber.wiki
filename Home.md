@@ -15,8 +15,9 @@
 ├── │   │           __init__.py
 ├── │   │
 ├── │   └─── ambiguity_measure_base.py
-├── │           trapezoidal_ambiguity_measure.py
-├── │           __init__.py
+├── │       │
+├── │       └───trapezoidal_ambiguity_measure.py
+├── │               __init__.py
 ├── │
 ├── ├───fuzzy_numbers
 ├── │   │
