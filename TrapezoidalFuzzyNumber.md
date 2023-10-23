@@ -7,7 +7,7 @@ Four values representing the trapezoidal fuzzy number:
 > [!Note]
 > In the documentation to standardise conventions, all descriptions will be presented as `𝑇𝑟𝑎(a₁, a₂, a₃, a₄)`.
 
-![](https://github.com/zakrzewskij/ambiguity_fuzzy_test/blob/main/wiki_images/trapezoidal_fuzzy_number.png)
+![](https://github.com/zakrzewskij/TrapezoidalFuzzyNumber/blob/master/wiki_images/trapezoidal_fuzzy_number.png)
 
 ***
 
@@ -25,7 +25,7 @@ Four values representing the trapezoidal fuzzy number:
 \Huge \mu_{a}(x) > 0
 ```
 
-![](https://github.com/zakrzewskij/ambiguity_fuzzy_test/blob/main/wiki_images/support.png)
+![](https://github.com/zakrzewskij/TrapezoidalFuzzyNumber/blob/master/wiki_images/support.png)
 
 ```python
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
@@ -47,7 +47,7 @@ print(tn.support)
 ```
 
 
-![](https://github.com/zakrzewskij/ambiguity_fuzzy_test/blob/main/wiki_images/core.png)
+![](https://github.com/zakrzewskij/TrapezoidalFuzzyNumber/blob/master/wiki_images/core.png)
 ```python
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn.core)
