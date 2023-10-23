@@ -14,7 +14,7 @@
 ├── │   │   └─── independent_trapezoidal_ambiguity_measure.py
 ├── │   │           __init__.py
 ├── │   │
-├── │   └─── ambiguity_measure_base.py
+├── │   └───ambiguity_measure_base.py
 ├── │       │
 ├── │       └───trapezoidal_ambiguity_measure.py
 ├── │               __init__.py
