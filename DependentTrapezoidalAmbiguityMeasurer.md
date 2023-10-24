@@ -69,6 +69,6 @@ table_Y = np.array([
 
 p_value= DependentTrapezoidalAmbiguityMeasurer.dependent_measure_data_ambiguity(*TrapezoidalAmbiguityMeasurer.measure_ambiguity([table_X, table_Y]))
 print(p_value)
-#0.001 <= p_value<= 0.003
+#0.001 <= p_value <= 0.003
 #Output: outputs an unambiguous value of type float for example, the aforementioned is in the range 0.001 <= p_value <= 0.003
 ```
