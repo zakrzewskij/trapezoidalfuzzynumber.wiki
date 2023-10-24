@@ -768,8 +768,8 @@ Ambiguity of the trapezoidal fuzzy number: 0.8333)
 from fuzzy_numbers import *
 import numpy as np
 
->>tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
->>print(tn.__repr__())
+tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
+print(tn.__repr__())
 # Output:  TrapezoidalFuzzyNumber(a=1, b=2, c=3, d=4, support=(1, 4), core=(2, 3), ambiguity=0.8333, width=2.0000)
 ```
 
