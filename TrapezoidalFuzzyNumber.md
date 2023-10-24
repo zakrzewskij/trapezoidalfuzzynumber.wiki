@@ -28,6 +28,9 @@ Four values representing the trapezoidal fuzzy number:
 ![](https://github.com/zakrzewskij/TrapezoidalFuzzyNumber/blob/master/wiki_images/support.png)
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn.support)
 # Output (1, 4)
@@ -49,6 +52,9 @@ print(tn.support)
 
 ![](https://github.com/zakrzewskij/TrapezoidalFuzzyNumber/blob/master/wiki_images/core.png)
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn.core)
 # Output:  (2, 3)
@@ -74,6 +80,9 @@ print(tn.core)
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn.alpha_interval
 # Output:  (0.8333333333333334, 1.6666666666666667)
@@ -110,6 +119,9 @@ s &= \frac{a_3 - a_2}{2}, \\ c &= \frac{a_3 + a_2}{2}, \\ l &= a_2 - a_1, \\ r &
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn.ambiguity)
 # Output:  0.8333333333333335
@@ -135,6 +147,9 @@ print(tn.ambiguity)
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn.expected_interval)
 # Output:  (1.5, 3.5)
@@ -159,6 +174,9 @@ print(tn.expected_interval)
 ```
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn.value)
 # Output:  2.5
@@ -182,6 +200,9 @@ print(tn.value)
 ```
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn.expected_value)
 # Output:  2.5
@@ -205,6 +226,9 @@ print(tn.expected_value)
 ```
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn.width)
 # Output:  2.0
@@ -219,6 +243,9 @@ print(tn.width)
 >The trapezoidal fuzzy number is positive if and only if the `a₁` is greater than or equal to 0. 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(-2, -1, 0, 1)
 print(tn1.is_positive)
 # Output: False
@@ -242,6 +269,9 @@ print(tn3.is_positive)
 >The trapezoidal fuzzy number is negative if and only if the `a₁` atrubute of the trapezoidal fuzzy number is less than 0. 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(-3,-2,-1,0)
 print(tn1.is_negative)
 #Output: True
@@ -261,6 +291,9 @@ print(tn2.is_negative)
 >The trapezoidal fuzzy number is arbitrary if and only if the `a₁`and  `a₄` of the trapezoidal fuzzy number satisfies the condition `a₁ < 0 <  a₄`.
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(-2, 1, 2, 3)
 print(tn1.is_arbitrary)
 #Output: True
@@ -284,6 +317,9 @@ print(tn3.is_arbitrary)
 > A trapezoidal fuzzy number is arbitrary whether the attributes `a₁, a₂, a₃, a₄` of a trapezoidal fuzzy number satisfy the condition `a₁ < a₂ ≤ a₃ < 0 < a₄` or `a₁ < a₂ < 0 < a₃ < a₄` or `a₁ < 0 ≤ a₂ < a₃ < a₄`, which are conditions for a near-zero trapezoidal fuzzy number.
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(-1, 0, 0.5, 1)
 print(tn1.is_near_zero)
 #Output: True
@@ -315,6 +351,9 @@ print(tn4.is_near_zero)
 >   - The trapezoidal fuzzy number does not have exactly four boundaries, or the boundaries are invalid, specifically, if they do not follow the order: `a₁ ≤ a₂ ≤ a₃ ≤ a₄`.
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn = TrapezoidalFuzzyNumber(-1, 0, 2, 3)
 ```
@@ -333,6 +372,9 @@ In general, the addition operation has been implemented by using the `+` operato
 > The addition of two trapezoidal fuzzy numbers  `𝐴 = 𝑇𝑟𝑎(a₁, a₂, a₃, a₄)` and `𝐵 = 𝑇𝑟𝑎(b₁, b₂, b₃, b₄)` is performed by adding the corresponding values `𝑇𝑟𝑎(a₁ + b₁, a₂ + b₂, a₃ + b₃, a₄ + b₄)` of both trapezoidal fuzzy numbers.
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn2 = TrapezoidalFuzzyNumber(2, 3, 4, 5)
 tn3 = tn1 + tn2
@@ -360,6 +402,9 @@ In general, the subtraction operation has been implemented by using the `-` oper
 > The subtraction of two trapezoidal fuzzy numbers `𝐴 = 𝑇𝑟𝑎(a₁, a₂, a₃, a₄)` and `𝐵 = 𝑇𝑟𝑎(b₁, b₂, b₃, b₄)` is performed by subtracting the corresponding values `𝑇𝑟𝑎(a₁ - b₄, a₂ - b₃, a₃ - b₂, a₄ - b₁)` of both trapezoidal fuzzy numbers.
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(3, 4, 5, 6)
 tn2 = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn3 = TrapezoidalFuzzyNumber(-11, -4,-2, 0)
@@ -394,6 +439,9 @@ Ambiguity of the trapezoidal fuzzy number: 3.3333)
 ### **`Multiplication`**
 In general, the multiplication operation is implemented by using the `*` operator. The user, in order to perform such a multiplication operation, should only be familiar with the possibilities of using the individual methods of the package, the full descriptions of which are presented below. However, in general, it is sufficient only to use the operator `*` correctly, where individual examples of this use are presented below:
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn2 = TrapezoidalFuzzyNumber(-1, 0, 2, 3)
 tn3 = TrapezoidalFuzzyNumber(-4, -3, -2, 0)
@@ -455,6 +503,9 @@ Ambiguity of the trapezoidal fuzzy number: 7.3333)
   - (`TrapezoidalFuzzyNumber`):  The result of right-side multiplication of trapezoidal fuzzy number by number.
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(-3, -1, 0, 4)
 tn2 = 2.0
 result = tn1 * tn2 
@@ -484,6 +535,9 @@ Ambiguity of the trapezoidal fuzzy number: 3.0000)
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn2 = TrapezoidalFuzzyNumber(2, 3, 4, 5)
 result = tn1 * tn2
@@ -527,6 +581,9 @@ H &= \max(a_1 \cdot b_1, a_1 \cdot b_4, a_4 \cdot b_1, a_4 \cdot b_4)
 ```
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn2 = TrapezoidalFuzzyNumber(2, 3, 4, 5)
 result = tn1.arbitrary_multiplication(tn2)
@@ -548,6 +605,9 @@ print(result)
 >   - If one trapezoidal trapezoidal fuzzy number is `positive` and the other is `negative`, the result is the element-wise multiplication of the first trapezoidal fuzzy number's boundaries with the reverse order of the second trapezoidal fuzzy number's boundaries.
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn2 = TrapezoidalFuzzyNumber(2, 3, 4, 5)
 result = tn1.restricted_multiplication(tn2)
@@ -570,6 +630,9 @@ print(result)
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn2 = TrapezoidalFuzzyNumber(-1, 0, 1, 2)
 result = tn1.semi_restricted_multiplication(tn2)
@@ -589,6 +652,9 @@ print(result)
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(0, 0.5, 1, 2)
 tn2 = TrapezoidalFuzzyNumber(-1, -0.5, 0, 1)
 result = tn1.semi_restricted_with_near_zero_multiplication(tn2)
@@ -612,6 +678,9 @@ In general, the division operation is implemented by using the `/` operator. The
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn1 = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 tn2 = TrapezoidalFuzzyNumber(2, 3, 4, 5)
 tn3 = tn1 / tn2
@@ -639,6 +708,9 @@ Ambiguity of the trapezoidal fuzzy number: 0.4667)
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 scalar_value = 2.0
 result = scalar_value / tn
@@ -666,6 +738,9 @@ In general, the negation operation is implemented by using the `-` operator. The
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 num = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 symmetric_num = -num
 print(symmetric_num)
@@ -690,6 +765,9 @@ Ambiguity of the trapezoidal fuzzy number: 0.8333)
 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 >>tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 >>print(tn.__repr__())
 # Output:  TrapezoidalFuzzyNumber(a=1, b=2, c=3, d=4, support=(1, 4), core=(2, 3), ambiguity=0.8333, width=2.0000)
@@ -710,6 +788,9 @@ Ambiguity of the trapezoidal fuzzy number: 0.8333)
 >   - `Ambiguity of the trapezoidal fuzzy number:` 
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn)
 """
@@ -742,6 +823,9 @@ Ambiguity of the trapezoidal fuzzy number: 0.8333
          \end{cases}
 ```
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
 print(tn.membership_function(2.5))
 # Output:  1
@@ -769,6 +853,9 @@ print(tn.membership_function(2.5))
 ```
 
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(-1, -0.25, 0.76, 4)
 fuzzy_str = tn.membership_function_string()
 print(fuzzy_str)
@@ -796,6 +883,9 @@ Output
 > [!Note]
 > The alpha-cut of a trapezoidal fuzzy number is a crisp interval obtained by cutting off the tails of the trapezoid according to the membership function value.
 ```python
+from fuzzy_numbers import *
+import numpy as np
+
 tn = TrapezoidalFuzzyNumber(0.2, 0.5, 1, 2)
 tn_alpha_cut = tn.calculate_alpha_cut()
 print(tn_alpha_cut)
