@@ -19,6 +19,7 @@
 > - If the conversion to trapezoidal fuzzy number fails or an error occurs. 
 
 ```python
+from ambiguity import *
 import numpy as np
 
 table_X = np.array([
@@ -35,7 +36,8 @@ table_Y = np.array([
     (50, 56, 64, 74)
 ])
 
-TrapezoidalAmbiguityMeasurer.measure_ambiguity([table_X, table_Y])
+result = TrapezoidalAmbiguityMeasurer.measure_ambiguity([table_X, table_Y])
+print(result)
 #Output: ((6.666666666666667, 4.833333333333333, 4.0, 4.333333333333333), (8.5, 5.166666666666666, 10.0, 6.666666666666666))
 ```
 
