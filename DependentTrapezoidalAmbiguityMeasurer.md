@@ -18,6 +18,7 @@
 > - If the number of input arguments is not equal to two or they are not of type ndarray an assert error will be returned.
 
 ```python
+from ambiguity import *
 import numpy as np
 
 table_X = np.array([
@@ -66,7 +67,8 @@ table_Y = np.array([
     (44, 50, 56, 66),
 ])
 
-result = DependentTrapezoidalAmbiguityMeasurer.dependent_measure_data_ambiguity(*AmbiguityForEachRowsInTuples.ambiguity_for_data([np.array(table_X), np.array(table_Y)]))
+result = DependentTrapezoidalAmbiguityMeasurer.dependent_measure_data_ambiguity(*TrapezoidalAmbiguityMeasurer.measure_ambiguity([table_X, table_Y]))
+print(result)
 #0.001 <= result <= 0.003
 #Output: outputs an unambiguous value of type float for example, the aforementioned is in the range 0.001 <= result <= 0.003
 ```
