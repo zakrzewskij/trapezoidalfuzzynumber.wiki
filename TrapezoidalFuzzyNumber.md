@@ -84,7 +84,7 @@ from fuzzy_numbers import *
 import numpy as np
 
 tn = TrapezoidalFuzzyNumber(1, 2, 3, 4)
-tn.alpha_interval
+print(tn.alpha_interval)
 # Output:  (0.8333333333333334, 1.6666666666666667)
 ```
 
