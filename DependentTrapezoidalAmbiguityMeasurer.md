@@ -8,7 +8,7 @@
   - (`Iterable[ndarray]`): Input arguments consisting of two NumPy arrays.
 
 **Returns**
-  - 9`float`): Result of the algorithmic calculations, which is the value of the test probability. (P-VALUE)
+  - (`float`): Result of the algorithmic calculations, which is the value of the test probability. (P-VALUE)
 
 >[!Note]
 >  Permutation algorithm for testing equality of ambiguity in two dependent fuzzy samples that tests the hypothesis `H₀ : AMB(X) = AMB(Y)` against the alternative hypothesis `H₁ : AMB(X) ≠ AMB(Y)` of equal ambiguity in two fuzzy samples.
