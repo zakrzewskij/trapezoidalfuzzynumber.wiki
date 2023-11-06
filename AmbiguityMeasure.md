@@ -4,7 +4,7 @@
 
 ### **`measure_ambiguity`**
 - **Parameters**
-  - `self` (`list` of `np.ndarray`): List of source NumPy arrays.
+  - (`list` of `np.ndarray`): List of source NumPy arrays.
 - **Returns**
   - `NotImplemented` : Return the ambiguity value of the fuzzy number.
 
