@@ -698,7 +698,7 @@ Ambiguity of the trapezoidal fuzzy number: 0.4667)
 
 - **Parameters**
    - (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
-   - `number` (`int` or `float`): The number to be divided by the trapezoidal fuzzy number.
+   - (`int` or `float`): The number to be divided by the trapezoidal fuzzy number.
 
 - **Returns**
   - `result` (`TrapezoidalFuzzyNumber`):  The result of the division the number by trapezoidal fuzzy number.
@@ -805,7 +805,7 @@ Ambiguity of the trapezoidal fuzzy number: 0.8333
 #### `membership_function`
 - **Parameters**
   - (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
-  - `position`(`float`): The position at which to compute the membership function value.
+  - (`float`): The position at which to compute the membership function value.
 - **Returns**
   - (`float`):  The membership function value of the trapezoidal fuzzy number at the given position.
 
@@ -833,7 +833,7 @@ print(tn.membership_function(2.5))
 #### `membership_function_string`
 - **Parameters**
   - (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
-  - `position`(`float` or `None`): : The value of `x` to be used in the membership function. If not provided, the string `x` will be used.
+  - (`float` or `None`): : The value of `x` to be used in the membership function. If not provided, the string `x` will be used.
 - **Returns**
   -  (`str`):  The formatted membership string.
 
