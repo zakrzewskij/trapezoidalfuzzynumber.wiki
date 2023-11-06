@@ -26,7 +26,7 @@ from fuzzy_numbers import *
 # References
 
 1. **Zakrzewski, J.** (2023).  
-   *Pakiet w R z implementacją dwupróbkowych testów permutacyjnych do weryfikacji równości niejednoznaczności w danych rozmytych*
+   *Pakiet w R z implementacją dwupróbkowych testów permutacyjnych do weryfikacji równości niejednoznaczności w danych rozmytych.*
 
 2. **Bętkowski, P.** (2000).  
    *Porównywanie liczb rozmytych i rozmyty opis niepewności w analizie wytrzymałościowej.*  
