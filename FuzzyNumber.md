@@ -33,28 +33,28 @@
 ### **`core`**
 
  - **Parameters**
-   - `self` (`FuzzyNumber`): The fuzzy number..
+   - (`FuzzyNumber`): The fuzzy number.
  - **Returns**
    - (`tuple of float`): The core of the fuzzy number.
 
 ### **`support`**
 
  - **Parameters**
-   - `self` (`FuzzyNumber`): The fuzzy number..
+   - (`FuzzyNumber`): The fuzzy number.
  - **Returns**
    - (`tuple of float`): The support of the fuzzy number.
 
 ### **`alpha_interval`**
 
  - **Parameters**
-   - `self` (`FuzzyNumber`): The fuzzy number..
+   - (`FuzzyNumber`): The fuzzy number.
  - **Returns**
    - (`tuple of float`): The alpha-cut interval of the fuzzy number.
 
 ### **`ambiguity`**
 
  - **Parameters**
-   - `self` (`FuzzyNumber`): The fuzzy number..
+   - (`FuzzyNumber`): The fuzzy number.
  - **Returns**
    - (`float`): The ambiguity of the fuzzy number.
 
@@ -65,14 +65,14 @@
 ### **`expected_interval`**
 
  - **Parameters**
-   - `self` (`FuzzyNumber`): The fuzzy number..
+   - (`FuzzyNumber`): The fuzzy number.
  - **Returns**
    - (`tuple of float`): The expected interval of the fuzzy number.
 
 ### **`expected_value`**
 
  - **Parameters**
-   - `self` (`FuzzyNumber`): The fuzzy number..
+   - (`FuzzyNumber`): The fuzzy number.
  - **Returns**
    - (`float`): The expected value of the fuzzy number.
 
