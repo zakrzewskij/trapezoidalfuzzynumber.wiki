@@ -364,7 +364,7 @@ In general, the addition operation has been implemented by using the `+` operato
 #### `__add__'`
 - **Parameters**
   - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
-  - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number to add.
+  - (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number to add.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`): The result of adding two trapezoidal fuzzy number.
 
@@ -394,7 +394,7 @@ In general, the subtraction operation has been implemented by using the `-` oper
 #### `__sub__`
 - **Parameters**
    - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
-   - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number  to subtract.
+   - (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number  to subtract.
 - **Returns**
    - (`TrapezoidalFuzzyNumber`): The result of subtracting two trapezoidal fuzzy number.
 
@@ -498,7 +498,7 @@ Ambiguity of the trapezoidal fuzzy number: 7.3333)
 #### `__mul__`
 - **Parameters**
    - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
-   - `other` (`float`):  Number by which the trapezoidal fuzzy number is multiplied.
+   - (`float`):  Number by which the trapezoidal fuzzy number is multiplied.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of right-side multiplication of trapezoidal fuzzy number by number.
 
@@ -521,7 +521,7 @@ Ambiguity of the trapezoidal fuzzy number: 3.0000)
 #### `__rmul__`
 - **Parameters**
    - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
-   - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number for multiplication.
+   - (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of right-side multiplication of trapezoidal fuzzy numbers.
 
@@ -555,7 +555,7 @@ Ambiguity of the trapezoidal fuzzy number: 5.0000)
 #### `arbitrary_multiplication`
 - **Parameters**
   - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
-  - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number for multiplication.
+  - (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of the arbitrary multiplication.
 
@@ -594,7 +594,7 @@ print(result)
 #### `restricted_multiplication`
 - **Parameters**
   - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
-  - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number  for multiplication.
+  - (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number  for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of the restricted multiplication.
 
@@ -618,7 +618,7 @@ print(result)
 #### `semi_restricted_multiplication`
 - **Parameters**
   - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
-  - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number  for multiplication.
+  - (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number  for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of the semi-restricted multiplication.
 
@@ -643,7 +643,7 @@ print(result)
 #### `semi_restricted_with_near_zero_multiplication`
 - **Parameters**
   - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
-  - `other` (`TrapezoidalFuzzyNumber`):  The other trapezoidal fuzzy number  for multiplication.
+  - (`TrapezoidalFuzzyNumber`):  The other trapezoidal fuzzy number  for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of the semi-restricted multiplication with near-zero.
 
@@ -668,7 +668,7 @@ In general, the division operation is implemented by using the `/` operator. The
 #### `__truediv__`
 - **Parameters**
   - (` TrapezoidalFuzzyNumber`):  The first trapezoidal fuzzy number.
-  - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number for divide.
+  - (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number for divide.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of dividing the by the trapezoidal fuzzy number.
 
