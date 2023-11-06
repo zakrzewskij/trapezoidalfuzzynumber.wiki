@@ -14,7 +14,7 @@ Four values representing the trapezoidal fuzzy number:
 ### **`support`**
 
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - (`tuple of float`): The support of the trapezoidal fuzzy number represented by the lower bounds (`a₁, a₄`).
 
@@ -39,7 +39,7 @@ print(tn.support)
 ### `core`
 
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
    - (`tuple of float`): The core of the trapezoidal fuzzy number represented by the upper bounds (`a₂, a₃`).
 
@@ -63,7 +63,7 @@ print(tn.core)
 ### **`alpha_interval`**
 
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - (`tuple` of `float`): The alpha-cut interval of the trapezoidal fuzzy number.
 
@@ -91,7 +91,7 @@ print(tn.alpha_interval)
 ### **`ambiguity`**
 
  - **Parameters**
-   - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+   - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
  - **Returns**
    - (`float`): The ambiguity of the trapezoidal fuzzy number.
 
@@ -130,7 +130,7 @@ print(tn.ambiguity)
 ### **`expected_interval`**
 
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
    - (`tuple of float`): The expected interval of the trapezoidal fuzzy number. 
 
@@ -158,7 +158,7 @@ print(tn.expected_interval)
 ### **`value`**
 
 - **Parameters**
-   - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+   - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
    - (`float`): The value of the trapezoidal fuzzy number.
 
@@ -184,7 +184,7 @@ print(tn.value)
 
 ### **`expected_value`**
 - **Parameters**
-   - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+   - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
    - (`float`): The expected value of the trapezoidal fuzzy number.
 
@@ -210,7 +210,7 @@ print(tn.expected_value)
 
 ### **`width`**
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - (`float`): The width of the trapezoidal fuzzy number.
 
@@ -235,7 +235,7 @@ print(tn.width)
 ```
 ### **`is_positive`**
 - **Parameters**
-   - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+   - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - (`bool`):  True if the trapezoidal fuzzy number is positive, False otherwise.
 
@@ -261,7 +261,7 @@ print(tn3.is_positive)
 
 ### **`is_negative`**
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - (`bool`):  True if the trapezoidal fuzzy number is negative, False otherwise.
 
@@ -283,7 +283,7 @@ print(tn2.is_negative)
 
 ### **`is_arbitrary`**
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - (`bool`):  True if the `a₁` attribute of the trapezoidal fuzzy number is less than 0 and the `a₄` attribute of the trapezoidal fuzzy number is greater than 0, otherwise False.
 
@@ -309,7 +309,7 @@ print(tn3.is_arbitrary)
 
 ### **`is_near_zero`**
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - (`bool`): True if the trapezoidal fuzzy number is a near-zero TrFN, False otherwise.
 
@@ -363,7 +363,7 @@ In general, the addition operation has been implemented by using the `+` operato
 
 #### `__add__'`
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
   - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number to add.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`): The result of adding two trapezoidal fuzzy number.
@@ -393,7 +393,7 @@ In general, the subtraction operation has been implemented by using the `-` oper
 
 #### `__sub__`
 - **Parameters**
-   - `self` (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
+   - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
    - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number  to subtract.
 - **Returns**
    - (`TrapezoidalFuzzyNumber`): The result of subtracting two trapezoidal fuzzy number.
@@ -497,7 +497,7 @@ Ambiguity of the trapezoidal fuzzy number: 7.3333)
 
 #### `__mul__`
 - **Parameters**
-   - `self` (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
+   - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
    - `other` (`float`):  Number by which the trapezoidal fuzzy number is multiplied.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of right-side multiplication of trapezoidal fuzzy number by number.
@@ -520,7 +520,7 @@ Ambiguity of the trapezoidal fuzzy number: 3.0000)
 
 #### `__rmul__`
 - **Parameters**
-   - `self` (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
+   - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
    - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of right-side multiplication of trapezoidal fuzzy numbers.
@@ -554,7 +554,7 @@ Ambiguity of the trapezoidal fuzzy number: 5.0000)
 
 #### `arbitrary_multiplication`
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
   - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of the arbitrary multiplication.
@@ -593,7 +593,7 @@ print(result)
 
 #### `restricted_multiplication`
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
   - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number  for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of the restricted multiplication.
@@ -617,7 +617,7 @@ print(result)
 
 #### `semi_restricted_multiplication`
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
   - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number  for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of the semi-restricted multiplication.
@@ -642,7 +642,7 @@ print(result)
 
 #### `semi_restricted_with_near_zero_multiplication`
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The first trapezoidal fuzzy number.
   - `other` (`TrapezoidalFuzzyNumber`):  The other trapezoidal fuzzy number  for multiplication.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of the semi-restricted multiplication with near-zero.
@@ -667,7 +667,7 @@ In general, the division operation is implemented by using the `/` operator. The
 
 #### `__truediv__`
 - **Parameters**
-  - `self` (` TrapezoidalFuzzyNumber`):  The first trapezoidal fuzzy number.
+  - (` TrapezoidalFuzzyNumber`):  The first trapezoidal fuzzy number.
   - `other` (`TrapezoidalFuzzyNumber`): The other trapezoidal fuzzy number for divide.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  The result of dividing the by the trapezoidal fuzzy number.
@@ -697,7 +697,7 @@ Ambiguity of the trapezoidal fuzzy number: 0.4667)
 #### `__rtruediv__`
 
 - **Parameters**
-   - `self` (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+   - (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
    - `number` (`int` or `float`): The number to be divided by the trapezoidal fuzzy number.
 
 - **Returns**
@@ -729,7 +729,7 @@ In general, the negation operation is implemented by using the `-` operator. The
 
 #### `__neg__`
 - **Parameters**
-  - `self` (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (`TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - (`TrapezoidalFuzzyNumber`):  Symmetric image of a trapezoidal fuzzy number.
 
@@ -756,7 +756,7 @@ Ambiguity of the trapezoidal fuzzy number: 0.8333)
 ### **`Display types`**
 #### `__repr__`
 - **Parameters**
-   - `self` (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+   - (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
  -  (`str`):  String representation of the trapezoidal fuzzy number.
 
@@ -776,7 +776,7 @@ print(tn.__repr__())
 
 #### `__str__`
 - **Parameters**
-  - `self` (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - (`str`):  String representation of the trapezoidal fuzzy number.
 
@@ -804,7 +804,7 @@ Ambiguity of the trapezoidal fuzzy number: 0.8333
 ### **`Membership function `**
 #### `membership_function`
 - **Parameters**
-  - `self` (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
   - `position`(`float`): The position at which to compute the membership function value.
 - **Returns**
   - (`float`):  The membership function value of the trapezoidal fuzzy number at the given position.
@@ -832,7 +832,7 @@ print(tn.membership_function(2.5))
 ```
 #### `membership_function_string`
 - **Parameters**
-  - `self` (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
   - `position`(`float` or `None`): : The value of `x` to be used in the membership function. If not provided, the string `x` will be used.
 - **Returns**
   -  (`str`):  The formatted membership string.
@@ -871,7 +871,7 @@ Output
 
 #### `calculate_alpha_cut`
 - **Parameters**
-  - `self` (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
+  - (` TrapezoidalFuzzyNumber`): The trapezoidal fuzzy number.
 - **Returns**
   - `alpha_cut` (`Tuple[Tuple[float, float], Tuple[float, float]]`): 
      - Tuple containing two sub 
