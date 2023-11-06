@@ -4,7 +4,7 @@
 
 ### `measure_ambiguity` 
 **Parameters**
-  - `self` (`list` of `np.ndarray`): List of source NumPy arrays containing trapezoidal fuzzy number.
+  - (`list` of `np.ndarray`): List of source NumPy arrays containing trapezoidal fuzzy number.
 **Returns**
   - `result_tables_ambiguity` (`Tuple[Tuple[float, ...], ...]`): Tuple of tuples representing the ambiguity values for each trapezoidal fuzzy number in the source NumPy arrays. Each inner tuple represents the ambiguity values for the trapezoidal fuzzy number in a specific NumPy array. Each element in the inner tuple corresponds to the ambiguity of the trapezoidal fuzzy number in the corresponding position in the NumPy array.
 
